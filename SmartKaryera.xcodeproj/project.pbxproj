@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		924CF1182E55CA66004F1F0A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 924CF0FE2E55CA64004F1F0A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 924CF1052E55CA64004F1F0A;
+			remoteInfo = SmartKaryera;
+		};
+		924CF1222E55CA66004F1F0A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 924CF0FE2E55CA64004F1F0A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 924CF1052E55CA64004F1F0A;
+			remoteInfo = SmartKaryera;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		924CF1062E55CA64004F1F0A /* SmartKaryera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartKaryera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		924CF1172E55CA66004F1F0A /* SmartKaryeraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SmartKaryeraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		924CF1212E55CA66004F1F0A /* SmartKaryeraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SmartKaryeraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		924CF1292E55CA66004F1F0A /* Exceptions for "SmartKaryera" folder in "SmartKaryera" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 924CF1052E55CA64004F1F0A /* SmartKaryera */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		924CF1082E55CA64004F1F0A /* SmartKaryera */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				924CF1292E55CA66004F1F0A /* Exceptions for "SmartKaryera" folder in "SmartKaryera" target */,
+			);
+			path = SmartKaryera;
+			sourceTree = "<group>";
+		};
+		924CF11A2E55CA66004F1F0A /* SmartKaryeraTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SmartKaryeraTests;
+			sourceTree = "<group>";
+		};
+		924CF1242E55CA66004F1F0A /* SmartKaryeraUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SmartKaryeraUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		924CF1032E55CA64004F1F0A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		924CF1142E55CA66004F1F0A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		924CF11E2E55CA66004F1F0A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		924CF0FD2E55CA64004F1F0A = {
+			isa = PBXGroup;
+			children = (
+				924CF1082E55CA64004F1F0A /* SmartKaryera */,
+				924CF11A2E55CA66004F1F0A /* SmartKaryeraTests */,
+				924CF1242E55CA66004F1F0A /* SmartKaryeraUITests */,
+				924CF1072E55CA64004F1F0A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		924CF1072E55CA64004F1F0A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				924CF1062E55CA64004F1F0A /* SmartKaryera.app */,
+				924CF1172E55CA66004F1F0A /* SmartKaryeraTests.xctest */,
+				924CF1212E55CA66004F1F0A /* SmartKaryeraUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		924CF1052E55CA64004F1F0A /* SmartKaryera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 924CF12A2E55CA66004F1F0A /* Build configuration list for PBXNativeTarget "SmartKaryera" */;
+			buildPhases = (
+				924CF1022E55CA64004F1F0A /* Sources */,
+				924CF1032E55CA64004F1F0A /* Frameworks */,
+				924CF1042E55CA64004F1F0A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				924CF1082E55CA64004F1F0A /* SmartKaryera */,
+			);
+			name = SmartKaryera;
+			packageProductDependencies = (
+			);
+			productName = SmartKaryera;
+			productReference = 924CF1062E55CA64004F1F0A /* SmartKaryera.app */;
+			productType = "com.apple.product-type.application";
+		};
+		924CF1162E55CA66004F1F0A /* SmartKaryeraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 924CF12F2E55CA66004F1F0A /* Build configuration list for PBXNativeTarget "SmartKaryeraTests" */;
+			buildPhases = (
+				924CF1132E55CA66004F1F0A /* Sources */,
+				924CF1142E55CA66004F1F0A /* Frameworks */,
+				924CF1152E55CA66004F1F0A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				924CF1192E55CA66004F1F0A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				924CF11A2E55CA66004F1F0A /* SmartKaryeraTests */,
+			);
+			name = SmartKaryeraTests;
+			packageProductDependencies = (
+			);
+			productName = SmartKaryeraTests;
+			productReference = 924CF1172E55CA66004F1F0A /* SmartKaryeraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		924CF1202E55CA66004F1F0A /* SmartKaryeraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 924CF1322E55CA66004F1F0A /* Build configuration list for PBXNativeTarget "SmartKaryeraUITests" */;
+			buildPhases = (
+				924CF11D2E55CA66004F1F0A /* Sources */,
+				924CF11E2E55CA66004F1F0A /* Frameworks */,
+				924CF11F2E55CA66004F1F0A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				924CF1232E55CA66004F1F0A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				924CF1242E55CA66004F1F0A /* SmartKaryeraUITests */,
+			);
+			name = SmartKaryeraUITests;
+			packageProductDependencies = (
+			);
+			productName = SmartKaryeraUITests;
+			productReference = 924CF1212E55CA66004F1F0A /* SmartKaryeraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		924CF0FE2E55CA64004F1F0A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					924CF1052E55CA64004F1F0A = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					924CF1162E55CA66004F1F0A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 924CF1052E55CA64004F1F0A;
+					};
+					924CF1202E55CA66004F1F0A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 924CF1052E55CA64004F1F0A;
+					};
+				};
+			};
+			buildConfigurationList = 924CF1012E55CA64004F1F0A /* Build configuration list for PBXProject "SmartKaryera" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 924CF0FD2E55CA64004F1F0A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 924CF1072E55CA64004F1F0A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				924CF1052E55CA64004F1F0A /* SmartKaryera */,
+				924CF1162E55CA66004F1F0A /* SmartKaryeraTests */,
+				924CF1202E55CA66004F1F0A /* SmartKaryeraUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		924CF1042E55CA64004F1F0A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		924CF1152E55CA66004F1F0A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		924CF11F2E55CA66004F1F0A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		924CF1022E55CA64004F1F0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		924CF1132E55CA66004F1F0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		924CF11D2E55CA66004F1F0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		924CF1192E55CA66004F1F0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 924CF1052E55CA64004F1F0A /* SmartKaryera */;
+			targetProxy = 924CF1182E55CA66004F1F0A /* PBXContainerItemProxy */;
+		};
+		924CF1232E55CA66004F1F0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 924CF1052E55CA64004F1F0A /* SmartKaryera */;
+			targetProxy = 924CF1222E55CA66004F1F0A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		924CF12B2E55CA66004F1F0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SmartKaryera/SmartKaryera.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SmartKaryera/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zamin.h.orujov-gmail.com.SmartKaryera";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		924CF12C2E55CA66004F1F0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SmartKaryera/SmartKaryera.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SmartKaryera/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zamin.h.orujov-gmail.com.SmartKaryera";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		924CF12D2E55CA66004F1F0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		924CF12E2E55CA66004F1F0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		924CF1302E55CA66004F1F0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zamin.h.orujov-gmail.com.SmartKaryeraTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SmartKaryera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SmartKaryera";
+			};
+			name = Debug;
+		};
+		924CF1312E55CA66004F1F0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zamin.h.orujov-gmail.com.SmartKaryeraTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SmartKaryera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SmartKaryera";
+			};
+			name = Release;
+		};
+		924CF1332E55CA66004F1F0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zamin.h.orujov-gmail.com.SmartKaryeraUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SmartKaryera;
+			};
+			name = Debug;
+		};
+		924CF1342E55CA66004F1F0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "zamin.h.orujov-gmail.com.SmartKaryeraUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SmartKaryera;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		924CF1012E55CA64004F1F0A /* Build configuration list for PBXProject "SmartKaryera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				924CF12D2E55CA66004F1F0A /* Debug */,
+				924CF12E2E55CA66004F1F0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		924CF12A2E55CA66004F1F0A /* Build configuration list for PBXNativeTarget "SmartKaryera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				924CF12B2E55CA66004F1F0A /* Debug */,
+				924CF12C2E55CA66004F1F0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		924CF12F2E55CA66004F1F0A /* Build configuration list for PBXNativeTarget "SmartKaryeraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				924CF1302E55CA66004F1F0A /* Debug */,
+				924CF1312E55CA66004F1F0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		924CF1322E55CA66004F1F0A /* Build configuration list for PBXNativeTarget "SmartKaryeraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				924CF1332E55CA66004F1F0A /* Debug */,
+				924CF1342E55CA66004F1F0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 924CF0FE2E55CA64004F1F0A /* Project object */;
+}
