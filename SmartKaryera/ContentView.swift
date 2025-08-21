@@ -9,52 +9,63 @@ import SwiftUI
 import SwiftData
 
 struct ContentView: View {
-    @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
-
+    @State private var userName=""
+    @State private var password=""
     var body: some View {
-        NavigationSplitView {
-            List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
-                    } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
+        NavigationStack{
+            
+            VStack{
+                
+                //  Color .blue.opacity(0.6)
+                Image("ƏƏSM")
+                
+                Text("Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi")
+                    .foregroundStyle(.fill)
+                    .font(.headline)
+                TextField("Adınızı daxil edin", text: $userName)
+                    .padding()
+                    .textFieldStyle(RoundedBorderTextFieldStyle())
+                    .cornerRadius(10)
+                SecureField("Şifrənizi daxil edin", text: $password)
+                    .padding()
+                    .textFieldStyle(RoundedBorderTextFieldStyle())
+                NavigationLink(destination: SwiftUIMain()){
+                    Text("Daxil ol")
+                        .padding()
+                        .frame(width: 200, height: 40)
+                        .background(Color.blue)
+                        .foregroundStyle(.white)
+                        .cornerRadius(10)
+                }
+                //                Button("Daxil ol"){}
+                //                    .padding()
+                //                    .frame(width: 200, height: 40)
+                //                    .background(Color.blue)
+                //                    .foregroundStyle(.white)
+                //                    .cornerRadius(10)
+                
+                HStack{
+                    Text("Şifrəni ubutdun:")
+                    Button("Şifrəni yenilə"){
+                        
                     }
+                    .foregroundStyle(Color.blue)
+                    .padding()
                 }
-                .onDelete(perform: deleteItems)
-            }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
-                }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
+                
+                VStack{
+                    
+                    Button("Qeydiyyatdan keç"){
+                        
                     }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
+                    .foregroundStyle(Color.blue)
+                    .padding()
                 }
-            }
-        } detail: {
-            Text("Select an item")
-        }
-    }
-
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
-        }
-    }
-
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
             }
         }
     }
 }
-
 #Preview {
     ContentView()
         .modelContainer(for: Item.self, inMemory: true)
